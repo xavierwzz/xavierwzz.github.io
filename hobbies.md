@@ -34,8 +34,8 @@ title: Hobbies
 
 
 <div>
-<img src="/images/funny1.jpg" style="width: 300px; height: 300px; object-fit: cover; padding: 5px;">
-<img src="/images/funny2.jpg" style="width: 250px; height: 250px; object-fit: cover; padding: 5px;">
+<img src="/images/funny1.jpg" style="width: 600px; height: auto; object-fit: contain; padding: 5px;">
+<img src="/images/funny2.jpg" style="width: 600px; height: auto; object-fit: contain; padding: 5px;">
 </div>
 <br>
 

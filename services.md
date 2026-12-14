@@ -10,15 +10,12 @@ title: Services
 
 - Research assistant of kinesiology lab (Director: Prof. Zhaowei Kong), University of Macau<br>2021/07/16-2023/06/30
 
-<br>
 ## Teaching assistant
 
 - Teaching assistant, University of Macau<br>2022/01/01-2022/05/31.
 - Teaching assistant, University of Macau<br>2021/08/18-2021/12/17.
 - Teaching assistant, University of Macau<br>2021/01/01-2021/05/31.
 - Teaching assistant, University of Macau<br>2020/09/01-2020/12/31.
-
-<br>
 
 ## Activities
 

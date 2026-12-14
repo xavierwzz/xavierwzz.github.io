@@ -57,19 +57,6 @@ Funders: Science and technology development fund, Macao SAR.<br>
 - [Effect of high-intensity interval training with low-carbohydrate diet on sleep quality](https://libdigital.um.edu.mo/um-theses/show/991010315476806306?src_url=%2Fsearch%2Fspecific%2Fdc-um-theses%3Fq%3Dwu%2Bzongze%26faculty%3DFaculty%2Bof%2BEducation%26from%3D%252Fum-theses%252Flist%252Fby-faculty%253Ffaculty%253DFaculty%252520of%252520Education%2526degree%253DMASTER%26type%3Ddc-um-theses&from=specific_search)<br>**Wu, Zongze** (Supervisor: Prof.Zhaowei Kong). Graduation thesis: excellent.
 Graduation honour: excellent.<br>
 
-  <br>
-
----
-
-## Activities
-
-- Academic internship (Heilongjiang ice sports base snow sports training center), excellent intern, 2018.<br>
-- National ice hockey team cross-major selection test (Harbin, Jilin, Shenyang), **only undergraduate student**(**Figure 1**), in preparation for the 2022 Beijing winter Olympic games. 2017/03.<br>
-- National student fitness standard test (Hohhot, Inner Mongolia), as a tester, I was appointed by the Ministry of Education of the People's Republic of China and selected by Harbin Sport University. 2017/11.<br>
-- National student fitness standard test (Jinan, Shandong), as a tester, I was appointed by the Ministry of Education of the People's Republic of China and selected by Harbin Sport University. 2016/11.<br>
-<img src="/images/2022olympic.jpg" style="width: 200px; height: 200px; object-fit: cover; padding: 5px;">.<br>
-**Figure 1**. The second from right.
-
 
   <br>
 

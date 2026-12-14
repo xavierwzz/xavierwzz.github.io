@@ -30,7 +30,14 @@ title: Hobbies
 </div>
 <br>Life is always full of challenges and possibilities, much like cooking. Every combination of seasonings can create an unexpected new flavor. It also demands patience and careful attention, reminding us that meaningful results often come from time and intention.
 
+## Funny poses & photos
 
+
+<div>
+<img src="/images/funny1.jpg" style="width: 200px; height: 200px; object-fit: cover; padding: 5px;">
+<img src="/images/funny2.jpg" style="width: 200px; height: 200px; object-fit: cover; padding: 5px;">
+</div>
+<br>
 
 ## Beaded bracelet
 

@@ -39,7 +39,7 @@ title: Publications
 [2021.04976.BD](https://repositorio-aberto.up.pt/handle/10216/170707), MOP125,000.00<br>Participated in, 2024-2025.<br>
 Funders: Fundação para a Ciência e a Tecnologia.<br>
 
-**Mater period**
+**Master period**
 - Effects of time restricted feeding with high interval training on health outcomes in overweight young females
 [MYRG2020-00266-FED](https://repository.um.edu.mo/handle/10692/92437), MOP125,000.00<br>As a researcher, 2021/04-2023/03.<br>
 Funders: University of Macau.<br>

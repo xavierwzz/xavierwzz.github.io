@@ -2,7 +2,6 @@
 layout: page
 permalink: /publications/index.html
 title: Publications
-classes: wide
 ---
 
 ## Journal manuscripts (#correspondence)
